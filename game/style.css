@@ -1,0 +1,25 @@
+/* Lanterndeep page shell: the game itself is drawn on one canvas. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #04100f; }
+body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(1100px 620px at 50% 38%, #12332f 0%, #071b19 55%, #030c0b 100%);
+  font-family: Georgia, "Times New Roman", serif;
+  overflow: hidden;
+}
+#stage { line-height: 0; }
+#game {
+  width: min(100vw, calc(100vh * 1.6));
+  height: auto;
+  aspect-ratio: 8 / 5;
+  display: block;
+  border-radius: 10px;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.75), 0 0 0 1px rgba(232, 184, 106, 0.22);
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: none;
+}
